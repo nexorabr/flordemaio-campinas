@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Flor de Maio · moda feminina na 13 de Maio, Campinas</title>
+<meta name="description" content="Flor de Maio: moda feminina acessível na Rua 13 de Maio, Centro de Campinas. Em até 4x sem juros e com entrega.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,300..800,0..100,0..1;1,9..144,300..800,0..100,0..1&family=Onest:wght@400;500;600&family=Martian+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --algodao:#f7f2ea; --folha:#16302a; --magenta:#e0177f; --linha:rgba(22,48,42,.18);
+  --f-display:'Fraunces',serif; --f-texto:'Onest',system-ui,sans-serif; --f-codigo:'Martian Mono',ui-monospace,monospace;
+  --s:7px; --pad:clamp(20px,5vw,72px);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--algodao);color:var(--folha);font:400 17px/1.55 var(--f-texto);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img{display:block;width:100%;height:100%;object-fit:cover}
+a{color:inherit}
+.mono{font:500 11px/1.4 var(--f-codigo);letter-spacing:.14em;text-transform:uppercase}
+.disp{font-family:var(--f-display);font-variation-settings:"SOFT" 100,"opsz" 144;font-weight:400;letter-spacing:-.02em;line-height:.95}
+.ital{font-style:italic;font-variation-settings:"SOFT" 100,"WONK" 1,"opsz" 144}
+.picote{
+  -webkit-mask:conic-gradient(from 135deg at top,#0000,#000 1deg 89deg,#0000 90deg) top/calc(2*var(--s)) 51% repeat-x,
+               conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) bottom/calc(2*var(--s)) 51% repeat-x;
+          mask:conic-gradient(from 135deg at top,#0000,#000 1deg 89deg,#0000 90deg) top/calc(2*var(--s)) 51% repeat-x,
+               conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) bottom/calc(2*var(--s)) 51% repeat-x;
+}
+.picote-baixo{
+  -webkit-mask:conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) 50%/calc(2*var(--s)) 100%;
+          mask:conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) 50%/calc(2*var(--s)) 100%;
+}
+.chips{display:flex;gap:6px}
+.chips i{width:22px;height:22px;display:block;outline:1px solid rgba(22,48,42,.12);outline-offset:-1px}
+.btn{white-space:nowrap;display:inline-flex;align-items:center;gap:12px;background:var(--magenta);color:#fff;text-decoration:none;
+  font:600 15px/1 var(--f-texto);padding:17px 24px;transition:background .2s,transform .2s}
+.btn:hover{background:#c40f6d;transform:translateY(-2px)}
+.btn span{font:500 11px var(--f-codigo);letter-spacing:.12em;opacity:.85}
+
+/* topo */
+.barra{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px var(--pad);border-bottom:1px solid var(--linha)}
+.marca{font-family:var(--f-display);font-style:italic;font-variation-settings:"SOFT" 100,"WONK" 1,"opsz" 144;font-size:28px;text-decoration:none;letter-spacing:-.01em}
+.marca b{color:var(--magenta);font-weight:400}
+.barra nav{display:flex;gap:28px;align-items:center}
+.barra nav a{text-decoration:none}
+.barra nav a:hover{color:var(--magenta)}
+
+.capa{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:0 var(--pad);padding:clamp(40px,7vw,96px) var(--pad) clamp(32px,5vw,64px);align-items:end}
+.capa .mono{margin-bottom:28px;display:flex;gap:18px;flex-wrap:wrap}
+.capa h1{font-size:clamp(52px,8.6vw,138px)}
+.capa h1 .ital{color:var(--magenta)}
+.capa aside{border-left:1px solid var(--linha);padding-left:28px;max-width:420px}
+.capa aside p{font-size:18px;margin-bottom:28px}
+
+.hero{position:relative;margin:0 var(--pad);aspect-ratio:16/8;overflow:hidden}
+.hero img{object-position:60% 40%}
+.hero .amostra{position:absolute;left:clamp(16px,4vw,56px);bottom:clamp(16px,4vw,56px);width:min(330px,72%)}
+.amostra{background:var(--algodao);padding:28px 24px 26px;transform:rotate(-1.5deg)}
+.amostra .mono{display:flex;justify-content:space-between;margin-bottom:12px}
+.amostra h3{font-size:32px;margin-bottom:6px}
+.amostra p{font-size:14px;margin-bottom:16px;line-height:1.4}
+
+/* faixa cartela */
+.faixa{display:grid;grid-template-columns:repeat(7,1fr);margin:clamp(48px,7vw,96px) var(--pad) 0;border-top:1px solid var(--linha)}
+.faixa div{padding:14px 0 0}
+.faixa i{display:block;height:56px;margin-bottom:10px}
+.faixa .mono{font-size:10px}
+
+/* amostras */
+.secao{padding:clamp(72px,10vw,140px) var(--pad) 0}
+.cabeca{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,4fr);gap:24px var(--pad);align-items:end;margin-bottom:clamp(40px,6vw,80px)}
+.cabeca h2{font-size:clamp(44px,6.4vw,96px)}
+.cabeca p{max-width:440px}
+.mostruario{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(40px,5vw,72px) clamp(16px,2.4vw,36px)}
+.peca{grid-column:span 4;display:flex;flex-direction:column}
+.peca:nth-child(1){grid-column:1/span 5}
+.peca:nth-child(2){grid-column:7/span 4;margin-top:120px}
+.peca:nth-child(3){grid-column:2/span 4}
+.peca:nth-child(4){grid-column:7/span 5;margin-top:-80px}
+.peca .foto{aspect-ratio:3/4;overflow:hidden;background:#e9e2d6}
+.peca .foto img{transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.peca:hover .foto img{transform:scale(1.03)}
+.peca .ficha{background:#fff;padding:22px 22px 24px;margin:-28px 18px 0 auto;width:calc(100% - 36px);position:relative}
+.peca .ficha .mono{display:flex;justify-content:space-between;margin-bottom:10px}
+.peca h3{font-size:clamp(28px,2.6vw,38px);margin-bottom:6px}
+.peca p{font-size:15px;line-height:1.45;margin-bottom:16px}
+.peca .rodape{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.peca .pedir{font:600 14px var(--f-texto);text-decoration:none;border-bottom:2px solid var(--magenta);padding-bottom:3px}
+.peca .pedir:hover{color:var(--magenta)}
+
+/* longo: peça larga horizontal */
+.larga{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:var(--pad);align-items:center;margin-top:clamp(72px,9vw,120px)}
+.larga .foto{aspect-ratio:9/14;overflow:hidden}
+.larga h3{font-size:clamp(48px,6vw,92px);margin:14px 0 18px}
+.larga p{max-width:420px;margin-bottom:24px}
+
+/* como pedir (escuro) */
+.escuro{background:var(--folha);color:var(--algodao);margin-top:clamp(96px,12vw,160px);padding:clamp(72px,9vw,128px) var(--pad)}
+.escuro .cabeca h2 .ital{color:#ff6fb0}
+.passos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid rgba(247,242,234,.25)}
+.passos div{padding:28px 28px 0 0}
+.passos div+div{padding-left:28px;border-left:1px solid rgba(247,242,234,.25)}
+.passos .disp{font-size:64px;display:block;margin-bottom:18px;color:#ff6fb0}
+.passos h3{font:600 20px/1.3 var(--f-texto);margin-bottom:8px}
+.passos p{opacity:.82;font-size:16px}
+.escuro .rodape-pedido{margin-top:56px;display:flex;gap:28px;align-items:center;flex-wrap:wrap}
+
+/* estampa da semana */
+.semana{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:var(--pad);align-items:center}
+.semana .foto{aspect-ratio:1;overflow:hidden}
+.semana h2{font-size:clamp(44px,5.6vw,84px);margin:14px 0 22px}
+.cartela{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:28px 0 8px}
+.cartela i{display:block;aspect-ratio:1}
+.cartela .mono{font-size:10px;margin-top:8px;display:block}
+
+/* loja */
+.loja{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,3fr) minmax(0,4fr);gap:clamp(16px,2.4vw,36px);align-items:end}
+.loja .f1{aspect-ratio:9/11;overflow:hidden}
+.loja .f2{aspect-ratio:3/4;overflow:hidden}
+.loja .info h2{font-size:clamp(40px,4.6vw,72px);margin:14px 0 24px}
+.loja dl{display:grid;grid-template-columns:auto 1fr;gap:12px 20px;border-top:1px solid var(--linha);padding-top:20px;font-size:16px}
+.loja dt{font:500 11px/1.9 var(--f-codigo);letter-spacing:.14em;text-transform:uppercase}
+.loja .info a.mapa{display:inline-block;margin-top:24px;font-weight:600;border-bottom:2px solid var(--magenta);text-decoration:none;padding-bottom:3px}
+
+footer{margin-top:clamp(96px,12vw,160px);border-top:1px solid var(--linha);padding:40px var(--pad) 48px;display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap}
+footer .disp{font-size:clamp(56px,10vw,160px)}
+
+/* entrada */
+@media (prefers-reduced-motion:no-preference){
+  .capa h1,.capa aside,.hero{animation:sobe .9s cubic-bezier(.2,.7,.2,1) both}
+  .capa aside{animation-delay:.15s}.hero{animation-delay:.25s}
+  .hero .amostra{animation:cai .9s .7s cubic-bezier(.2,.8,.2,1.1) both}
+  @keyframes sobe{from{opacity:0;transform:translateY(24px)}}
+  @keyframes cai{from{opacity:0;transform:translateY(-18px) rotate(-6deg)}}
+  .revela{opacity:0;transform:translateY(28px);transition:opacity .8s,transform .8s cubic-bezier(.2,.7,.2,1)}
+  .revela.on{opacity:1;transform:none}
+}
+
+@media (max-width:900px){
+  .barra nav a:not(.btn){display:none}
+  .capa,.cabeca,.larga,.semana{grid-template-columns:1fr}
+  .capa aside{border-left:0;padding-left:0;border-top:1px solid var(--linha);padding-top:24px;margin-top:32px}
+  .hero{aspect-ratio:auto;overflow:visible}
+  .hero img{height:min(120vw,520px);object-position:78% 50%}
+  .hero .amostra{position:relative;left:auto;bottom:auto;width:auto;margin:-48px 14px 0 14px}
+  .faixa{grid-template-columns:repeat(7,1fr)!important}
+  .faixa .mono{display:none}
+  .escuro .btn span{display:none}
+  .mostruario{grid-template-columns:1fr}
+  .peca:nth-child(n){grid-column:auto;margin-top:0}
+  .passos{grid-template-columns:1fr}
+  .passos div,.passos div+div{padding:28px 0;border-left:0;border-bottom:1px solid rgba(247,242,234,.25)}
+  .loja{grid-template-columns:1fr 1fr}
+  .loja .info{grid-column:1/-1;order:-1}
+  .loja .f1{aspect-ratio:3/4}
+}
+@media (max-width:480px){
+  .barra{padding:14px 18px}
+  .marca{font-size:24px}
+  .barra .btn{padding:12px 14px;font-size:13px}
+  .barra .btn span{display:none}
+  .amostra h3{font-size:26px}
+}
+</style>
+</head>
+<body>
+
+<header class="barra">
+  <a class="marca" href="#">Flor <b>de</b> Maio</a>
+  <nav>
+    <a class="mono" href="#mostruario">Mostruário</a>
+    <a class="mono" href="#como-pedir">Como pedir</a>
+    <a class="mono" href="#loja">A loja</a>
+    <a class="btn" href="https://ig.me/m/lojaflordemaio.campinas" target="_blank" rel="noopener">Chamar no direct <span>→</span></a>
+  </nav>
+</header>
+
+<main>
+<section class="capa">
+  <div>
+    <p class="mono"><span>Mostruário nº 01</span><span>Verão</span><span>Rua 13 de Maio, 101</span></p>
+    <h1 class="disp">A estampa que se vê <span class="ital">do outro lado</span> da rua.</h1>
+  </div>
+  <aside>
+    <p>Moda feminina acessível no Centro de Campinas. Arara, hibisco, rosa azul: cada peça aqui tem um código. Gostou, manda o código no direct e a gente separa.</p>
+    <a class="btn" href="#mostruario">Ver o mostruário <span>FM-01 → 06</span></a>
+  </aside>
+</section>
+
+<figure class="hero">
+  <img src="img/hero.jpg" alt="Vestido longo tomara que caia com estampa de araras e hibiscos, em fundo turquesa claro">
+  <figcaption class="amostra picote">
+    <span class="mono"><span>FM-01</span><span>Estampa da capa</span></span>
+    <h3 class="disp ital">Longo Arara</h3>
+    <p>Tomara que caia de lastex, araras e hibiscos sobre fundo branco.</p>
+    <span class="chips"><i style="background:#5cc3b8"></i><i style="background:#f2658f"></i><i style="background:#f39a3d"></i><i style="background:#2f7a4f"></i></span>
+  </figcaption>
+</figure>
+
+<div class="faixa" aria-hidden="true">
+  <div><i style="background:#5cc3b8"></i><span class="mono">Folha</span></div>
+  <div><i style="background:#f2658f"></i><span class="mono">Hibisco</span></div>
+  <div><i style="background:#7fb2e5"></i><span class="mono">Rosa azul</span></div>
+  <div><i style="background:#d8262c"></i><span class="mono">Vermelho</span></div>
+  <div><i style="background:#a24a26"></i><span class="mono">Terracota</span></div>
+  <div><i style="background:#f5e7a8"></i><span class="mono">Manteiga</span></div>
+  <div><i style="background:#e0177f"></i><span class="mono">Fachada</span></div>
+</div>
+
+<section class="secao" id="mostruario">
+  <div class="cabeca revela">
+    <h2 class="disp">O <span class="ital">mostruário</span></h2>
+    <p>Cada look foi fotografado na cor da própria estampa. Do lado de cada um, a cartela e o código pra você pedir sem precisar explicar qual é.</p>
+  </div>
+
+  <div class="mostruario">
+    <article class="peca revela">
+      <div class="foto"><img src="img/rosas.jpg" alt="Conjunto frente única com saia em camadas, estampa de rosas azuis" loading="lazy"></div>
+      <div class="ficha picote-baixo">
+        <span class="mono"><span>FM-02</span><span>Conjunto</span></span>
+        <h3 class="disp ital">Rosa Azul</h3>
+        <p>Blusa frente única e saia em camadas, rosas azuis e amarelo-claro.</p>
+        <div class="rodape"><span class="chips"><i style="background:#7fb2e5"></i><i style="background:#2f6fb8"></i><i style="background:#f3e3a0"></i><i style="background:#9cb98a"></i></span><a class="pedir" href="https://ig.me/m/lojaflordemaio.campinas" target="_blank" rel="noopener">Pedir FM-02</a></div>
+      </div>
+    </article>
+    <article class="peca revela">
+      <div class="foto"><img src="img/vermelho.jpg" alt="Vestido midi vermelho tomara que caia com babado na cintura, em fundo verde" loading="lazy"></div>
+      <div class="ficha picote-baixo">
+        <span class="mono"><span>FM-03</span><span>Vestido</span></span>
+        <h3 class="disp ital">Vermelho Peplum</h3>
+        <p>Tomara que caia midi, justo, com babado na cintura.</p>
+        <div class="rodape"><span class="chips"><i style="background:#d8262c"></i><i style="background:#16302a"></i><i style="background:#e8c9a8"></i><i style="background:#f7f2ea"></i></span><a class="pedir" href="https://ig.me/m/lojaflordemaio.campinas" target="_blank" rel="noopener">Pedir FM-03</a></div>
+      </div>
+    </article>
+    <article class="peca revela">
+      <div class="foto"><img src="img/pantalona.jpg" alt="Blusa azul com estampa de pássaros tropicais e calça pantalona terracota" loading="lazy"></div>
+      <div class="ficha picote-baixo">
+        <span class="mono"><span>FM-04</span><span>Look</span></span>
+        <h3 class="disp ital">Pantalona Terracota</h3>
+        <p>Calça pantalona de pregas com a blusa de pássaros tropicais.</p>
+        <div class="rodape"><span class="chips"><i style="background:#a24a26"></i><i style="background:#a9c8ea"></i><i style="background:#f05a3c"></i><i style="background:#5a4a9c"></i></span><a class="pedir" href="https://ig.me/m/lojaflordemaio.campinas" target="_blank" rel="noopener">Pedir FM-04</a></div>
+      </div>
+    </article>
+    <article class="peca revela">
+      <div class="foto"><img src="img/fachada-look.jpg" alt="Camiseta rosa com renda preta e legging, na parede magenta da loja" loading="lazy"></div>
+      <div class="ficha picote-baixo">
+        <span class="mono"><span>FM-05</span><span>Na loja</span></span>
+        <h3 class="disp ital">Camiseta Renda</h3>
+        <p>Camiseta rosa com aplique de renda preta. Foto na parede da própria loja.</p>
+        <div class="rodape"><span class="chips"><i style="background:#f6d3dc"></i><i style="background:#1b1b1b"></i><i style="background:#e0177f"></i><i style="background:#c9c9c9"></i></span><a class="pedir" href="https://ig.me/m/lojaflordemaio.campinas" target="_blank" rel="noopener">Pedir FM-05</a></div>
+      </div>
+    </article>
+  </div>
+
+  <div class="larga revela">
+    <div class="foto"><img src="img/longo.jpg" alt="Vestido longo amarelo-manteiga com flores laranja e magenta" loading="lazy"></div>
+    <div>
+      <span class="mono">FM-06 · Vestido longo</span>
+      <h3 class="disp">Longo <span class="ital">Manteiga</span></h3>
+      <p>Tomara que caia de lastex com flores laranja e magenta. Tem na arara em outras cores de fundo também: pergunta no direct quais estão na loja.</p>
+      <span class="chips" style="margin-bottom:28px"><i style="background:#f5e7a8"></i><i style="background:#f39a3d"></i><i style="background:#c7368f"></i><i style="background:#8a5a32"></i></span>
+      <a class="btn" href="https://ig.me/m/lojaflordemaio.campinas" target="_blank" rel="noopener">Pedir o FM-06 <span>direct</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="escuro" id="como-pedir">
+  <div class="cabeca revela">
+    <h2 class="disp">Pedir é <span class="ital">mandar o código.</span></h2>
+    <p>Sem formulário, sem cadastro. A conversa é com a gente mesmo, no direct do Instagram.</p>
+  </div>
+  <div class="passos">
+    <div class="revela"><span class="disp ital">1</span><h3>Escolhe a amostra</h3><p>Anota o código que está na ficha da peça: FM-01, FM-02…</p></div>
+    <div class="revela"><span class="disp ital">2</span><h3>Manda no direct</h3><p>O código e o seu tamanho. A gente confere o que tem na loja e manda foto se você quiser.</p></div>
+    <div class="revela"><span class="disp ital">3</span><h3>Recebe ou retira</h3><p>Em até 4x sem juros. Tem entrega, ou você passa na 13 de Maio. Os valores a gente passa na conversa.</p></div>
+  </div>
+  <div class="rodape-pedido">
+    <a class="btn" href="https://ig.me/m/lojaflordemaio.campinas" target="_blank" rel="noopener">Abrir o direct <span>@lojaflordemaio.campinas</span></a>
+  </div>
+</section>
+
+<section class="secao">
+  <div class="semana">
+    <div class="foto revela"><img src="img/detalhe.jpg" alt="Tecido com estampa de araras e hibiscos com borda picotada e retalhos de cor" loading="lazy"></div>
+    <div class="revela">
+      <span class="mono">A estampa da semana · FM-01</span>
+      <h2 class="disp">Arara, hibisco e <span class="ital">muita folha.</span></h2>
+      <p>A estampa da capa, de perto. As quatro cores dela combinam com quase tudo que tem na loja: escolhe uma e monta o resto do look por ela.</p>
+      <div class="cartela">
+        <div><i style="background:#2bb5c2"></i><span class="mono">Turquesa</span></div>
+        <div><i style="background:#c2338f"></i><span class="mono">Hibisco</span></div>
+        <div><i style="background:#f08a2c"></i><span class="mono">Laranja</span></div>
+        <div><i style="background:#6a9f3a"></i><span class="mono">Folha</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="secao" id="loja">
+  <div class="loja">
+    <div class="f1 revela"><img src="img/fachada.jpg" alt="Fachada magenta da Flor de Maio com letreiro branco, na Rua 13 de Maio" loading="lazy"></div>
+    <div class="f2 revela"><img src="img/balcao.jpg" alt="Balcão branco com filete dourado e o nome Flor de Maio na parede" loading="lazy"></div>
+    <div class="info revela">
+      <span class="mono">A loja</span>
+      <h2 class="disp">A parede <span class="ital">pink</span> da 13 de Maio.</h2>
+      <dl>
+        <dt>Onde</dt><dd>Rua 13 de Maio, 101 · Centro, Campinas</dd>
+        <dt>Horário</dt><dd>Seg a sex, 9h às 18h<br>Sábado, 8h às 17h</dd>
+        <dt>Pagamento</dt><dd>Em até 4x sem juros</dd>
+        <dt>Entrega</dt><dd>Sim, combina no direct</dd>
+      </dl>
+      <a class="mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+13+de+Maio+101+Campinas" target="_blank" rel="noopener">Abrir no mapa</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <span class="disp ital">Flor de Maio</span>
+  <span class="mono">Moda feminina · Centro, Campinas · @lojaflordemaio.campinas</span>
+</footer>
+
+<script>
+(()=>{const els=document.querySelectorAll('.revela');
+if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches){els.forEach(e=>e.classList.add('on'));return}
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
+els.forEach(e=>io.observe(e));})();
+</script>
+</body>
+</html>
